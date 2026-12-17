@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Двадцать лучших игр для приставки",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "games"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url", "scale", "note"],
+      "properties": {
+        "name": { "$ref": "#/definitions/text" },
+        "url": { "type": "string", "pattern": "^https://[^\\s]+$" },
+        "scale": { "type": "integer", "minimum": 1, "description": "Максимум оценки, например 100 у Metacritic." },
+        "note": { "$ref": "#/definitions/text", "description": "Кто поставил оценки и по какому принципу составлен список." }
+      }
+    },
+    "games": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "description": "Места в рейтинге соответствуют порядку игр в списке.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "year", "genre", "score", "description"],
+        "properties": {
+          "title": { "$ref": "#/definitions/text" },
+          "year": { "type": "integer", "minimum": 1950 },
+          "genre": { "$ref": "#/definitions/text" },
+          "score": { "type": "number", "minimum": 0 },
+          "description": { "$ref": "#/definitions/text", "description": "Своя краткая рецензия для карточки." }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" }
+  }
+}

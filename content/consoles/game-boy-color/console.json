@@ -1,0 +1,104 @@
+{
+  "$schema": "../../schemas/console.schema.json",
+  "name": "Game Boy Color",
+  "brand": "Nintendo",
+  "type": "handheld",
+  "aliases": [
+    "gbc",
+    "gameboy color",
+    "gameboycolor",
+    "game boy colour",
+    "гейм бой колор",
+    "геймбой колор",
+    "геймбой цветной"
+  ],
+  "release": {
+    "date": "1998-10-21",
+    "region": "Япония"
+  },
+  "period": "1998–2003",
+  "image": {
+    "file": "photo.webp",
+    "alt": "Фиолетовый Game Boy Color спереди",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Color-Purple.png",
+    "license": "Public domain"
+  },
+  "introduction": "Цветной экран и библиотека, которая поместилась в два кармана.",
+  "history": "Game Boy Color добавил цвет к формату, знакомому владельцам Game Boy. Старые картриджи сохранили совместимость, а новые игры могли использовать больше памяти и более быстрый режим процессора. У консоли остались сменные батарейки и отражающий экран без подсветки.",
+  "specifications": [
+    {
+      "name": "Процессор",
+      "value": "8-битный Sharp SM83, до 8,39 МГц"
+    },
+    {
+      "name": "Память",
+      "value": "32 КБ рабочей, 16 КБ видеопамяти"
+    },
+    {
+      "name": "Экран",
+      "value": "Цветной ЖК, 160 × 144, без подсветки"
+    },
+    {
+      "name": "Питание",
+      "value": "2 батарейки AA"
+    },
+    {
+      "name": "Совместимость",
+      "value": "Картриджи Game Boy и Game Boy Color"
+    }
+  ],
+  "revisions": {
+    "title": "Издания Game Boy Color",
+    "note": "У заводских изданий ниже один модельный номер CGB-001. Отличия в оформлении, поэтому при покупке экран и контакты важнее цвета корпуса.",
+    "models": [
+      "Обычные цвета",
+      "Atomic Purple",
+      "Pokémon Edition"
+    ],
+    "rows": [
+      {
+        "feature": "Корпус",
+        "values": [
+          "Непрозрачный",
+          "Полупрозрачный фиолетовый",
+          "Оформление Pokémon"
+        ]
+      },
+      {
+        "feature": "Маркировка",
+        "values": [
+          "CGB-001",
+          "CGB-001",
+          "CGB-001"
+        ]
+      },
+      {
+        "feature": "Подсветка",
+        "values": [
+          "Нет",
+          "Нет",
+          "Нет"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Профиль Game Boy Color",
+      "href": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy-Color/Game-Boy-Color-627137.html"
+    },
+    {
+      "label": "Модель CGB-001 в музее",
+      "href": "https://collection.sciencemuseumgroup.org.uk/objects/co8184137/nintendo-game-boy-color-model-cgb-001-games-console"
+    },
+    {
+      "label": "Технические данные и годы",
+      "href": "https://en.wikipedia.org/wiki/Game_Boy_Color"
+    },
+    {
+      "label": "Издания Pokémon",
+      "href": "https://www.serebii.net/games/consoles/gameboycolor.shtml"
+    }
+  ]
+}

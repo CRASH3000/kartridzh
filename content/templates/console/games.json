@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/games.schema.json",
+  "source": {
+    "name": "Название рейтинга",
+    "url": "https://example.com/",
+    "scale": 100,
+    "note": "Откуда взяты оценки и места."
+  },
+  "games": [
+    {
+      "title": "Название первой игры",
+      "year": 2000,
+      "genre": "Жанр",
+      "score": 90,
+      "description": "Два предложения о том, чем интересна эта игра."
+    }
+  ]
+}

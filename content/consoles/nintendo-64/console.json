@@ -1,0 +1,112 @@
+{
+  "$schema": "../../schemas/console.schema.json",
+  "name": "Nintendo 64",
+  "brand": "Nintendo",
+  "type": "home",
+  "aliases": [
+    "n64",
+    "n 64",
+    "нинтендо 64",
+    "nintendo64",
+    "нинтендо64",
+    "ультра 64",
+    "ultra 64"
+  ],
+  "release": {
+    "date": "1996-06-23",
+    "region": "Япония"
+  },
+  "period": "1996–2003",
+  "image": {
+    "file": "photo.webp",
+    "alt": "Чёрная Nintendo 64 с серым контроллером",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:N64-Console-Set.png",
+    "license": "Public domain"
+  },
+  "introduction": "Четыре порта, один телевизор и новая привычка играть в трёх измерениях.",
+  "history": "Nintendo 64 вышла в Японии вместе с Super Mario 64. Аналоговый стик позволял менять скорость и направление движения в трёхмерных мирах. Nintendo сохранила картриджи, а четыре встроенных порта сделали матчи в одной комнате визитной карточкой системы.",
+  "specifications": [
+    {
+      "name": "Процессор",
+      "value": "NEC VR4300, 64 бита, 93,75 МГц"
+    },
+    {
+      "name": "Оперативная память",
+      "value": "4 МБ RDRAM, до 8 МБ с Expansion Pak"
+    },
+    {
+      "name": "Носитель",
+      "value": "Фирменный картридж Nintendo 64"
+    },
+    {
+      "name": "Контроллеры",
+      "value": "Четыре порта · аналоговый стик"
+    },
+    {
+      "name": "Видео",
+      "value": "Аналоговый выход Multi Out"
+    }
+  ],
+  "revisions": {
+    "title": "Ревизии Nintendo 64",
+    "note": "Основные различия этих изданий — корпус и комплектация. Для картриджей всё равно важно проверить регион консоли. Expansion Pak допускается на всех трёх моделях и нужен для отдельных игр.",
+    "models": [
+      "Оригинальная",
+      "Funtastic",
+      "Pikachu Edition"
+    ],
+    "rows": [
+      {
+        "feature": "Появление",
+        "values": [
+          "1996",
+          "2000 (США)",
+          "2000"
+        ]
+      },
+      {
+        "feature": "Корпус",
+        "values": [
+          "Непрозрачный серо-чёрный",
+          "Цветной полупрозрачный",
+          "Увеличенный корпус с Пикачу"
+        ]
+      },
+      {
+        "feature": "Сброс",
+        "values": [
+          "Кнопка Reset",
+          "Кнопка Reset",
+          "Лапа Пикачу"
+        ]
+      },
+      {
+        "feature": "Нижний порт расширения",
+        "values": [
+          "Есть",
+          "Есть",
+          "Нет"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "История Nintendo",
+      "href": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html"
+    },
+    {
+      "label": "Профиль Nintendo 64",
+      "href": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-64/Nintendo-64-625959.html"
+    },
+    {
+      "label": "Технические данные и годы",
+      "href": "https://en.wikipedia.org/wiki/Nintendo_64"
+    },
+    {
+      "label": "Различия моделей",
+      "href": "https://consolemods.org/wiki/N64:N64_Model_Differences"
+    }
+  ]
+}

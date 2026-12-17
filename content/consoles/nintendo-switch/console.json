@@ -1,0 +1,122 @@
+{
+  "$schema": "../../schemas/console.schema.json",
+  "name": "Nintendo Switch",
+  "brand": "Nintendo",
+  "type": "hybrid",
+  "aliases": [
+    "switch",
+    "ns",
+    "нинтендо свитч",
+    "нинтендо свич",
+    "nintendoswitch",
+    "switch oled",
+    "switch lite"
+  ],
+  "release": {
+    "date": "2017-03-03",
+    "region": "Мировой старт"
+  },
+  "period": "С 2017",
+  "image": {
+    "file": "photo.webp",
+    "alt": "Nintendo Switch с красным и синим контроллерами Joy-Con",
+    "author": "Evan-Amos и Gunnar.offel",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png",
+    "license": "Public domain"
+  },
+  "introduction": "Одна игра продолжается у телевизора, в дороге и за столом.",
+  "history": "Первая Nintendo Switch вышла в марте 2017 года. Основной сценарий — вынуть консоль из док-станции и продолжить ту же игру в портативном режиме. Съёмные Joy-Con работают в паре либо по отдельности. Switch Lite сделала ставку на карманный формат, а OLED-модель получила экран большей диагонали.",
+  "specifications": [
+    {
+      "name": "Процессор",
+      "value": "Специализированный NVIDIA Tegra"
+    },
+    {
+      "name": "Экран",
+      "value": "6,2″ LCD · 1280 × 720 (первая модель)"
+    },
+    {
+      "name": "Накопитель",
+      "value": "32 ГБ · расширение microSD"
+    },
+    {
+      "name": "Носитель",
+      "value": "Игровая карта Nintendo Switch и цифровые игры"
+    },
+    {
+      "name": "Видео через док",
+      "value": "До 1920 × 1080 при 60 кадрах/с"
+    }
+  ],
+  "revisions": {
+    "title": "Ревизии Nintendo Switch",
+    "note": "Для игры на телевизоре нужны обычная Switch или OLED. Обычная модель 2019 года дольше работает от батареи, а Lite остаётся самой компактной.",
+    "models": [
+      "Switch (2017)",
+      "Switch (2019)",
+      "Switch Lite",
+      "Switch OLED"
+    ],
+    "rows": [
+      {
+        "feature": "Экран",
+        "values": [
+          "6,2″ LCD",
+          "6,2″ LCD",
+          "5,5″ LCD",
+          "7″ OLED"
+        ]
+      },
+      {
+        "feature": "Режим ТВ",
+        "values": [
+          "Да",
+          "Да",
+          "Нет",
+          "Да"
+        ]
+      },
+      {
+        "feature": "Автономность",
+        "values": [
+          "2,5–6,5 ч",
+          "4,5–9 ч",
+          "3–7 ч",
+          "4,5–9 ч"
+        ]
+      },
+      {
+        "feature": "Память",
+        "values": [
+          "32 ГБ",
+          "32 ГБ",
+          "32 ГБ",
+          "64 ГБ"
+        ]
+      },
+      {
+        "feature": "Съёмные Joy-Con",
+        "values": [
+          "Да",
+          "Да",
+          "Нет",
+          "Да"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Анонс Nintendo Switch",
+      "href": "https://www.nintendo.com/en-gb/News/2017/January/Nintendo-Switch-launches-on-3rd-March--1173122.html"
+    },
+    {
+      "label": "Сравнение моделей Nintendo",
+      "href": "https://www.nintendo.com/us/gaming-systems/switch/tech-specs/"
+    },
+    {
+      "label": "Данные об автономности",
+      "href": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/46835"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Страница игровой приставки",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "brand", "type", "aliases", "release", "period", "image", "introduction", "history", "specifications", "revisions", "sources"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "$ref": "#/definitions/text", "description": "Полное название на карточке и странице." },
+    "brand": { "$ref": "#/definitions/text" },
+    "type": { "enum": ["home", "handheld", "hybrid"], "description": "home — стационарная, handheld — портативная, hybrid — гибридная." },
+    "aliases": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/text" }, "description": "Другие названия, которые можно ввести в поиск." },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "region"],
+      "properties": {
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "Дата первого выпуска в виде ГГГГ-ММ-ДД." },
+        "region": { "$ref": "#/definitions/text" }
+      }
+    },
+    "period": { "$ref": "#/definitions/text", "description": "Годы выпуска или начало выпуска для актуальной модели." },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "alt", "author", "source", "license"],
+      "properties": {
+        "file": { "type": "string", "pattern": "^[A-Za-z0-9_-]+\\.(avif|jpeg|jpg|png|webp)$", "description": "Имя фото в этой же папке." },
+        "alt": { "$ref": "#/definitions/text", "description": "Что видно на фото. Это описание читает скринридер." },
+        "author": { "$ref": "#/definitions/text" },
+        "source": { "$ref": "#/definitions/url" },
+        "license": { "$ref": "#/definitions/text" }
+      }
+    },
+    "introduction": { "$ref": "#/definitions/text", "description": "Одна фраза для карточки и обложки досье." },
+    "history": { "$ref": "#/definitions/text", "description": "Историческая справка." },
+    "specifications": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "value"],
+        "properties": {
+          "name": { "$ref": "#/definitions/text" },
+          "value": { "$ref": "#/definitions/text" }
+        }
+      }
+    },
+    "revisions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "note", "models", "rows"],
+      "properties": {
+        "title": { "$ref": "#/definitions/text" },
+        "note": { "$ref": "#/definitions/text" },
+        "models": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/definitions/text" } },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["feature", "values"],
+            "properties": {
+              "feature": { "$ref": "#/definitions/text" },
+              "values": { "type": "array", "items": { "$ref": "#/definitions/text" }, "description": "По одному значению на модель, в том же порядке." }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "href"],
+        "properties": {
+          "label": { "$ref": "#/definitions/text" },
+          "href": { "$ref": "#/definitions/url" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "url": { "type": "string", "pattern": "^https://[^\\s]+$" }
+  }
+}

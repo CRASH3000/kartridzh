@@ -1,0 +1,132 @@
+{
+  "$schema": "../../schemas/console.schema.json",
+  "name": "PlayStation Portable",
+  "brand": "Sony",
+  "type": "handheld",
+  "aliases": [
+    "psp",
+    "sony psp",
+    "play station portable",
+    "playstationportable",
+    "псп",
+    "плейстейшен портейбл",
+    "psp 1000"
+  ],
+  "release": {
+    "date": "2004-12-12",
+    "region": "Япония"
+  },
+  "period": "2004–2014",
+  "image": {
+    "file": "photo.webp",
+    "alt": "Чёрная Sony PSP-1000 с широким экраном",
+    "author": "Evan-Amos и Alphathon",
+    "source": "https://commons.wikimedia.org/wiki/File:PSP-1000.png",
+    "license": "CC BY-SA 3.0"
+  },
+  "introduction": "Широкий экран, диски UMD и большие игры в дороге.",
+  "history": "Sony выпустила свою первую портативную PlayStation в Японии в декабре 2004 года. На UMD выходили игры и фильмы, а Memory Stick Duo хранила сохранения и медиа. Поздние модели стали тоньше, а PSP Go перешла на цифровую библиотеку.",
+  "specifications": [
+    {
+      "name": "Процессор",
+      "value": "PSP CPU, до 333 МГц"
+    },
+    {
+      "name": "Память",
+      "value": "32 МБ ОЗУ у PSP-1000"
+    },
+    {
+      "name": "Экран",
+      "value": "4,3″ · 480 × 272 пикселей"
+    },
+    {
+      "name": "Носитель",
+      "value": "UMD · Memory Stick Duo / PRO Duo"
+    },
+    {
+      "name": "Связь",
+      "value": "Wi-Fi 802.11b (PSP-1000)"
+    }
+  ],
+  "revisions": {
+    "title": "Ревизии PlayStation Portable",
+    "note": "Если коллекционируете диски, подойдут модели с UMD. PSP Go покупают для цифровой библиотеки. У PSP Street есть UMD, но отсутствует Wi-Fi.",
+    "models": [
+      "PSP-1000",
+      "PSP-2000",
+      "PSP-3000",
+      "PSP Go",
+      "PSP Street"
+    ],
+    "rows": [
+      {
+        "feature": "Появление",
+        "values": [
+          "2004",
+          "2007",
+          "2008",
+          "2009",
+          "2011"
+        ]
+      },
+      {
+        "feature": "Экран",
+        "values": [
+          "4,3″ LCD",
+          "4,3″ LCD",
+          "4,3″ LCD, улучшенные цвета",
+          "3,8″ LCD",
+          "4,3″ LCD"
+        ]
+      },
+      {
+        "feature": "Диски UMD",
+        "values": [
+          "Да",
+          "Да",
+          "Да",
+          "Нет",
+          "Да"
+        ]
+      },
+      {
+        "feature": "Wi-Fi",
+        "values": [
+          "Да",
+          "Да",
+          "Да",
+          "Да",
+          "Нет"
+        ]
+      },
+      {
+        "feature": "Особенность",
+        "values": [
+          "Первая модель",
+          "Тоньше и легче",
+          "Встроенный микрофон",
+          "Слайдер · 16 ГБ",
+          "Монофонический динамик"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "История PSP от PlayStation",
+      "href": "https://www.playstation.com/en-gb/playstation-history/2000-ps2-psp/"
+    },
+    {
+      "label": "Спецификация Sony · PDF",
+      "href": "https://sonyinteractive.com/uploads/sites/5/2023/02/040512a.pdf"
+    },
+    {
+      "label": "Анонс PSP Street",
+      "href": "https://blog.playstation.com/archive/2011/08/17/new-psp-announced-at-gamescom-2011/"
+    },
+    {
+      "label": "Хронология и модели PSP",
+      "href": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+    }
+  ]
+}
