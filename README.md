@@ -1,44 +1,53 @@
 # Картридж
 
-Интерактивный архив игровых приставок в оформлении старого игрового журнала. Здесь можно найти консоль, сравнить её модели и выбрать игру из подборки. В первой версии есть Nintendo 64, Game Boy Color, PSP и Nintendo Switch.
+**Архив игровых приставок в духе старых игровых журналов.** Найди знакомую консоль, сравни её ревизии и выбери, во что сыграть.
 
-[Лендинг на Vercel](https://kartridzh.vercel.app/) · [Storybook на Vercel](https://kartridzh-ui.vercel.app/?path=/story/kartridzh-overview--spread) · [Репозиторий UI-kit](https://github.com/CRASH3000/kartridzh-ui)
+[Открыть сайт](https://kartridzh.vercel.app/) · [Перейти в каталог](https://kartridzh.vercel.app/catalog/) · [Storybook](https://kartridzh-ui.vercel.app/?path=/story/kartridzh-overview--spread)
 
-## Запуск в VS Code
+[![Главная страница «Картриджа» с поиском и фотографией PSP](docs/screenshots/home.jpg)](https://kartridzh.vercel.app/)
 
-Открой папку `kartridzh` в VS Code. Понадобится Node.js 24. В терминале редактора выполни команды.
+## Что в каталоге
+
+Сейчас в архиве Nintendo 64, Game Boy Color, PSP и Nintendo Switch. Поиск понимает полные названия и сокращения вроде `N64` и `GBC`. В каталоге можно отфильтровать стационарные, портативные и гибридные приставки.
+
+У каждой консоли есть страница с фотографией, датой выхода, характеристиками и таблицей ревизий. Там же — 20 игр с короткими рецензиями. Оценки взяты из Metacritic, а для Game Boy Color — из Nintendo Life. Ссылка на рейтинг есть в каждой подборке.
+
+[![Каталог с фильтрами и карточками четырёх приставок](docs/screenshots/catalog.jpg)](https://kartridzh.vercel.app/catalog/)
+
+## Запуск
+
+Понадобятся Git и Node.js 24. Выполни команды в терминале.
 
 ```sh
+git clone https://github.com/CRASH3000/kartridzh.git
+cd kartridzh
 npm ci
 npm run dev
 ```
 
-Перейди по адресу, который выведет терминал. Обычно это [localhost:5173](http://localhost:5173/). Для проверки перед публикацией запусти `npm run build`. После сборки команда `npm run preview` покажет готовую версию локально.
+Открой адрес из терминала. Обычно это [localhost:5173](http://localhost:5173/). Для проверки готовой сборки есть `npm run build` и `npm run preview`.
 
-## Как обновить архив
+## Как обновить каталог
 
-**Начни с папки [`content/`](content/README.md).** У каждой приставки есть `console.json` с досье, `games.json` с подборкой и отдельное фото. Скопируй [папку-шаблон](content/templates/console/) для новой приставки. Поиск, каталог и страница собираются из этих данных автоматически. В VS Code схемы подсказывают, какие поля заполнить.
+У каждой приставки своя папка в [`content/consoles/`](content/consoles/). В `console.json` лежат тексты и характеристики, в `games.json` — игры, а фото хранится рядом. Чтобы добавить консоль, скопируй [папку-шаблон](content/templates/console/) и заполни её. Сайт сам добавит карточку в каталог, включит название в поиск и соберёт страницу.
 
-| Папка | Что в ней лежит |
+VS Code подсказывает, как заполнить поля. Команда `npm run check` проверяет данные и показывает, в каком файле ошибка. [Инструкция по редактированию контента](content/README.md)
+
+## Как собран сайт
+
+Лендинг написан на React и TypeScript. Все восемь компонентов, стили и темы приходят из [`kartridzh-ui@0.1.1`](https://github.com/CRASH3000/kartridzh-ui/releases/tag/v0.1.1), установленного как npm-зависимость.
+
+| Где | Компоненты UI‑kit |
 | --- | --- |
-| [`content/consoles/`](content/consoles/) | Досье, подборки и фотографии по приставкам |
-| [`src/pages/`](src/pages/) | Общие шаблоны поиска, каталога и страницы приставки |
-| [`src/components/`](src/components/) | Шапка сайта с навигацией и переключателем темы |
-| [`scripts/`](scripts/) | Проверка содержимого и подготовка прямых ссылок при сборке |
+| Шапка сайта | Navigation, Switch |
+| Поиск | TextField, Button с меняющимся символом контроллера |
+| Каталог | Tabs, MediaCard |
+| Страница приставки | Accordion, ComparisonTable, MediaCard |
 
-## Как устроен интерфейс
+Шаблоны страниц лежат в [`src/pages/`](src/pages/), общая шапка — в [`src/components/`](src/components/), а проверка данных и сборка прямых ссылок — в [`scripts/`](scripts/).
 
-Пакет [`kartridzh-ui@0.1.1`](https://github.com/CRASH3000/kartridzh-ui/releases/tag/v0.1.1) установлен через npm. Версия и адрес архива закреплены в `package-lock.json`. Лендинг использует типы, стили и темы из библиотеки.
-
-| Маршрут | Компоненты библиотеки |
-| --- | --- |
-| Все страницы | Navigation и Switch |
-| Главная | TextField и Button с меняющимся символом контроллера |
-| Каталог | Tabs и MediaCard |
-| Досье | Accordion, ComparisonTable и MediaCard |
-
-Композиция страниц, управление состояниями, тема и подключение готового пакета опираются на вебинары 3–4, 7 и 12 из материалов курса. Источники сведений и оценок указаны в каждом досье. Палитра «Бумага» и «Чернила» наследуется из UI‑kit. [Сочетание № 32 Сандзо Вады](https://colorcombinations.org/palettes/wada-032-ochraceous-salmon-night-green/) · [Фотографии и лицензии](content/README.md#фотографии)
+Проект сделан для курса по дизайн-системам. Композиция, состояния, темы и подключение готового пакета опираются на вебинары 3–4, 7 и 12. [Палитра Сандзо Вады](https://colorcombinations.org/palettes/wada-032-ochraceous-salmon-night-green/) · [Фотографии и лицензии](content/README.md#фотографии)
 
 ## Публикация
 
-GitHub Actions проверяет данные и сборку при изменениях в `main` и pull request. Vercel использует настройки из `vercel.json`. Из связанного проекта можно выложить проверенные изменения через `vercel deploy --prod`.
+GitHub Actions проверяет данные и собирает сайт на изменениях в `main` и в pull requests. Vercel берёт параметры сборки из `vercel.json`. Чтобы опубликовать изменения из связанной папки проекта, выполни `vercel deploy --prod`.
