@@ -18,14 +18,3 @@
 4. Выполни `npm run build`. Консоль появится в каталоге, поиске и по своему адресу. Каталог сортируется по дате первого выпуска.
 
 Фото на главной берётся из папки, выбранной в [`site.json`](site.json). Меняй `featuredConsole`, если хочешь поставить на обложку другую приставку. После проверки отправь изменения в репозиторий. Порядок публикации указан в [README проекта](../README.md#публикация).
-
-## Фотографии
-
-| Приставка | Автор и оригинал | Лицензия |
-| --- | --- | --- |
-| Nintendo 64 | [Evan-Amos](https://commons.wikimedia.org/wiki/File:N64-Console-Set.png) | Общественное достояние |
-| Game Boy Color | [Evan-Amos](https://commons.wikimedia.org/wiki/File:Game-Boy-Color-Purple.png) | Общественное достояние |
-| PSP | [Evan-Amos и Alphathon](https://commons.wikimedia.org/wiki/File:PSP-1000.png) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
-| Nintendo Switch | [Evan-Amos и Gunnar.offel](https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png) | Общественное достояние |
-
-Фотографии уменьшены и сохранены в WebP. Отзывы в карточках написаны для «Картриджа». Источник и шкала оценок находятся в `games.json` каждой приставки.
